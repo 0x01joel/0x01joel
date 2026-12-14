@@ -1,1 +1,1 @@
-<img width="2934" height="2015" alt="chitoge_kirisaki" src="https://github.com/user-attachments/assets/a0efa0a3-d2d8-452a-9596-5fec1ef7ddad" />
+<img width="2934" height="2015" alt="chitogekirisaki_nisekoi" src="https://github.com/user-attachments/assets/d56deb24-e789-43a8-aec5-faced30c8228" />
